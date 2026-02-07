@@ -1,0 +1,778 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\API\\API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\API\\API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\API\\API.csproj",
+        "projectName": "API",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\API\\API.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\Project.DTO.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\Project.DTO.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\Projet.Services.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\Projet.Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Steeltoe.Configuration.ConfigServer": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "Steeltoe.Discovery.Eureka": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\Project.DTO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\Project.DTO.csproj",
+        "projectName": "Project.DTO",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\Project.DTO.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.DTO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj",
+        "projectName": "Projet.Entities",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\Projet.Enums.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\Projet.Enums.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj",
+        "projectName": "Projet.BLL.Contract",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\Projet.BLL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\Projet.BLL.csproj",
+        "projectName": "Projet.BLL",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\Projet.BLL.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj",
+        "projectName": "Projet.Context",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj",
+        "projectName": "Projet.DAL.Contracts",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj",
+        "projectName": "Projet.DAL",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Conext\\Projet.Context.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\Projet.Enums.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\Projet.Enums.csproj",
+        "projectName": "Projet.Enums",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\Projet.Enums.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Enums\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\Projet.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\Projet.Services.csproj",
+        "projectName": "Projet.Services",
+        "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\Projet.Services.csproj",
+        "packagesPath": "C:\\Users\\JemailMedAmine\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\JemailMedAmine\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Project.Entities\\Projet.Entities.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL.Contract\\Projet.BLL.Contract.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\Projet.BLL.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.BLL\\Projet.BLL.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL.Contracts\\Projet.DAL.Contracts.csproj"
+              },
+              "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj": {
+                "projectPath": "C:\\Users\\JemailMedAmine\\Desktop\\Projet MS - Copie\\GestionAdminSSMS-MS\\Projet.DAL\\Projet.DAL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

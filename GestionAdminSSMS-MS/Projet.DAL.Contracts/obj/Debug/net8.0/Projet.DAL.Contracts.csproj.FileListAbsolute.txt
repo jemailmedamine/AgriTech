@@ -1,0 +1,44 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\refint\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.DAL.Contracts\obj\Debug\net8.0\ref\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\refint\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.DAL.Contracts\obj\Debug\net8.0\ref\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\refint\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\ref\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\refint\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.DAL.Contracts\obj\Debug\net8.0\ref\Projet.DAL.Contracts.dll

@@ -1,0 +1,44 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\refint\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.BLL.Contract\obj\Debug\net8.0\ref\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\refint\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.BLL.Contract\obj\Debug\net8.0\ref\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\refint\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\ref\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\refint\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.BLL.Contract\obj\Debug\net8.0\ref\Projet.BLL.Contract.dll

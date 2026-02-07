@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements
+env/
+venv/
+.anaconda/
+.conda/
+
+# IDE / éditeurs
+.vscode/
+.vs/
+.idea/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Fichiers sensibles
+*.pem
+*.key
+
+# Windows system
+AppData/
+NTUSER.*

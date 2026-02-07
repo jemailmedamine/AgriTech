@@ -1,0 +1,44 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\bin\Debug\net8.0\Projet.Enums.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\refint\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Enums\obj\Debug\net8.0\ref\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\refint\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Enums\obj\Debug\net8.0\ref\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\refint\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\ref\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\refint\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Enums\obj\Debug\net8.0\ref\Projet.Enums.dll

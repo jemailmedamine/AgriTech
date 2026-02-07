@@ -1,0 +1,108 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Services.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.S.CBA77F83.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\refint\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\obj\Debug\net8.0\ref\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.BLL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Context.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.DAL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.DAL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.BLL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Projet.Services\bin\Debug\net8.0\Projet.Context.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Services.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.BLL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Context.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.DAL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.DAL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.BLL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Context.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.S.CBA77F83.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\refint\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Projet.Services\obj\Debug\net8.0\ref\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Context.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Context.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.S.CBA77F83.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\refint\Projet.Services.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\ref\Projet.Services.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Context.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.Contract.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.Contracts.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.DAL.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.BLL.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Context.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.S.CBA77F83.Up2Date
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\refint\Projet.Services.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\Projet.Services.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Projet.Services\obj\Debug\net8.0\ref\Projet.Services.dll

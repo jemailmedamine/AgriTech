@@ -1,0 +1,16 @@
+create table owners (
+     ido int PRIMARY key AUTO_INCREMENT,
+    nom varchar(50) not null,
+    prenom varchar(50) not null,
+    tel varchar(50) 
+    );
+
+
+create table store (
+     ids int PRIMARY key AUTO_INCREMENT,
+    nom varchar(100) not null,
+    adress text not null,
+    tel varchar(50) not null,
+    ido int,
+    FOREIGN key (ido) REFERENCES owners(ido)
+    );

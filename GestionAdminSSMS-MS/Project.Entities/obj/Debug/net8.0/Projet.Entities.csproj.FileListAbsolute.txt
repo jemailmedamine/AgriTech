@@ -1,0 +1,60 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\bin\Debug\net8.0\Projet.Entities.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.E.2FFF0D52.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\refint\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.Entities\obj\Debug\net8.0\ref\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\bin\Debug\net8.0\Projet.Entities.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.E.2FFF0D52.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\refint\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.Entities\obj\Debug\net8.0\ref\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.E.2FFF0D52.Up2Date
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\refint\Projet.Entities.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\ref\Projet.Entities.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Enums.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\bin\Debug\net8.0\Projet.Enums.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.AssemblyReference.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.E.2FFF0D52.Up2Date
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\refint\Projet.Entities.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\Projet.Entities.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.Entities\obj\Debug\net8.0\ref\Projet.Entities.dll

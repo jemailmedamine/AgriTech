@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Projet.BLL/1.0.0": {
+        "dependencies": {
+          "Projet.BLL.Contract": "1.0.0",
+          "Projet.DAL.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "Projet.BLL.dll": {}
+        }
+      },
+      "Projet.BLL.Contract/1.0.0": {
+        "runtime": {
+          "Projet.BLL.Contract.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Projet.DAL.Contracts/1.0.0": {
+        "runtime": {
+          "Projet.DAL.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Projet.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Projet.BLL.Contract/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Projet.DAL.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

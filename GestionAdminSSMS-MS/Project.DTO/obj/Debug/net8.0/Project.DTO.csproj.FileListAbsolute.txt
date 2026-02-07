@@ -1,0 +1,44 @@
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\bin\Debug\net8.0\Project.DTO.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\bin\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\bin\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\refint\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdmin\Project.DTO\obj\Debug\net8.0\ref\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\bin\Debug\net8.0\Project.DTO.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\bin\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\bin\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\refint\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS\Project.DTO\obj\Debug\net8.0\ref\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.deps.json
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfo.cs
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\refint\Project.DTO.dll
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\source\repos\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\ref\Project.DTO.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.deps.json
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\bin\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfoInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.AssemblyInfo.cs
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.csproj.CoreCompileInputs.cache
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\refint\Project.DTO.dll
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\Project.DTO.pdb
+C:\Users\JemailMedAmine\Desktop\Projet MS - Copie\GestionAdminSSMS-MS\Project.DTO\obj\Debug\net8.0\ref\Project.DTO.dll
